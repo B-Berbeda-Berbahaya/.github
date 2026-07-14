@@ -1,0 +1,38 @@
+name: UI Enhancement
+description: Components or screen implementation/update
+title: "[UI] "
+labels: ["ui"]
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      placeholder: Create login page UI
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: UI Type
+      options:
+        - Component
+        - Screen
+        - Color
+        - Test
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirement
+    attributes:
+      label: Requirement
+      placeholder: Describe the UI requirement
+    validations:
+      required: true
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: Design Reference
+      placeholder: Figma / Screenshot / URL
